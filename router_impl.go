@@ -127,10 +127,7 @@ type AdvertisementPublisher interface {
 	PublishWithdrawal(w *PathWithdrawal) error
 }
 
-// NewRouter constructs a fully-functional Router. The earlier package-
-// level New() returned ErrNotImplemented; this entry point replaces it.
-// Callers should still go through New() in production code so the stub
-// path can be dropped in a future release.
+// NewRouter constructs a Router from cfg. The returned Router is not started.
 func NewRouter(cfg Config) (Router, error) {
 	if cfg.NodeID == "" || cfg.PrivKey == nil {
 		return nil, errInvalidConfig

@@ -143,15 +143,7 @@ type NetworkContextProvider interface {
 	LocalNetworks() []NetworkID
 }
 
-// New creates a Router. Returned Router is not started. Delegates to
-// NewRouter — this entry point exists so callers don't need to track
-// the deprecation of the previous stub return.
-func New(cfg Config) (Router, error) {
-	return NewRouter(cfg)
-}
-
 var (
-	ErrNotImplemented     = errors.New("route: not implemented")
 	ErrSignatureInvalid   = errors.New("route: signature verification failed")
 	ErrPathLoop           = errors.New("route: path contains loop")
 	ErrPathTooLong        = errors.New("route: path exceeds MaxHops")
