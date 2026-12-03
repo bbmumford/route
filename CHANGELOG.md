@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/bbmumford/route/compare/v0.1.0...v0.2.0) (2026-12-03)
+
+
+### ⚠ BREAKING CHANGES
+
+* NewRouter is the one constructor; New, which only called it, and ErrNotImplemented, which nothing returns, are removed
+
+### Code Refactoring
+
+* NewRouter is the one constructor; New, which only called it, and ErrNotImplemented, which nothing returns, are removed ([6bf3959](https://github.com/bbmumford/route/commit/6bf39597497e71e9b6593fa23e3a8e2e8eff1796))
+
 ## [0.1.0](https://github.com/bbmumford/route/compare/v0.0.3...v0.1.0) (2026-11-25)
 
 
